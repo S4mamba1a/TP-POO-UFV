@@ -37,8 +37,11 @@ public class ClienteService {
         clienteRepository.salvar(c);
     }
 
-    public void editar(Cliente c) throws ClienteJaCadastradoException, MenorDeIdadeException, SQLException {
+    public void editar(Cliente c) throws ClienteJaCadastradoException, MenorDeIdadeException, ClienteSemContratanteException, SQLException {
         Cliente existente = clienteRepository.buscarPorNome(c.getNome());
+        if (existente.getContratante() == null) {
+            throw new ClienteSemContratanteException("O cliente precisa estar vinculado a um contratante.");
+        }
         if (existente != null && existente.getId() != c.getId()) {
             throw new ClienteJaCadastradoException("Já existe um cliente com esse nome.");
         }

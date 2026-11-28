@@ -50,7 +50,7 @@
       <children>
             <VBox alignment="CENTER" layoutX="140.0" layoutY="77.0" prefHeight="200.0" prefWidth="352.0">
                <children>
-                  <Label styleClass="titulo" text="A Ultima Risada">
+                  <Label styleClass="titulo" text="A Última Risada">
                      <font>
                         <Font size="18.0" />
                      </font>
