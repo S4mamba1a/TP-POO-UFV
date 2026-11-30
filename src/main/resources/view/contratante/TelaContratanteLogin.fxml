@@ -49,12 +49,12 @@
          <children>
             <Button mnemonicParsing="false" onAction="#onVoltarClicado" text="Voltar">
                <VBox.margin>
-                  <Insets left="10.0" top="25.0" />
+                  <Insets left="10.0" top="10.0" />
                </VBox.margin>
             </Button>
          </children>
       </VBox>
-      <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="272.0">
+<VBox alignment="CENTER" fillWidth="false" VBox.vgrow="ALWAYS">
          <children>
             <Label contentDisplay="CENTER" styleClass="titulo" text="Login">
                <font>
